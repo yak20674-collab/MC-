@@ -1,0 +1,12 @@
+game.Players.PlayerAdded:Connect(function(player)
+	-- Membuat folder leaderstats di dalam player
+	local leaderstats = Instance.new("Folder")
+	leaderstats.Name = "leaderstats"
+	leaderstats.Parent = player
+
+	-- Membuat variabel Koin/Uang
+	local koin = Instance.new("IntValue")
+	koin.Name = "Koin" -- Nama yang akan muncul di layar
+	koin.Value = 0     -- Jumlah awal koin saat baru masuk
+	koin.Parent = leaderstats
+end)
